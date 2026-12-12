@@ -6,6 +6,9 @@ Edapado is provided by **Christo Sojan**, an individual
 developer in **Ernakulam district, Kerala, India**. Privacy and support
 contact: christosojan.contact@gmail.com.
 
+Continuing to use Edapado after this Privacy Policy is presented means you
+accept this policy, subject to your rights under applicable law.
+
 ## 2. Data on your device
 
 Edapado is an offline-first personal record-keeping app. Your financial
@@ -49,6 +52,11 @@ your device settings and those services' policies. The developer does not
 control those services. App stores and operating-system providers may collect
 their own installation, purchase, or diagnostic information separately.
 
+If you open a legal or license link from About, your browser or another
+external app connects to GitHub. GitHub and your browser provider may receive
+connection information, such as your IP address, under their own policies.
+Edapado does not attach your financial records to these links.
+
 ## 4. Support email
 
 Contact support displays an email address that you can copy. Edapado does not
@@ -76,9 +84,8 @@ Local records remain on your device until you delete them or remove app data;
 uninstallation may remove them. Exported copies and files held by other
 services must be managed separately. The developer cannot remotely access or
 delete local app records or copies held by your chosen destinations. You can
-review or revoke acceptance in Settings; revocation blocks app access but
-does not erase local records. Maintain a secure, user-controlled backup if you
-need one; recovery is not guaranteed.
+stop using Edapado at any time. Maintain a secure, user-controlled backup if
+you need one; recovery is not guaranteed.
 
 For support-email access, correction, or deletion requests, contact the
 developer at the address above. We will respond as required by applicable
